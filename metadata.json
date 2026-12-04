@@ -1,0 +1,6 @@
+{
+  "name": "Weatly",
+  "description": "Minimalist dark-mode weather, air quality, pollen, outfit, and radar app powered by Open-Meteo and RainViewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
